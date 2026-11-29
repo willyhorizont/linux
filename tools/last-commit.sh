@@ -4,7 +4,7 @@ $HOME/willyhorizont.github.io/linux/confirm-cmd.sh --msg "Confirm Commit" || exi
 
 SD=$(dirname "$(realpath "$0")")
 RD=$(realpath "$SD/..")
-V="0.12.0" # ! DON'T FORGET TO CHANGE VERSION BEFORE RUNNING !!!! run git tag -d "$V" in case accidentally ran
+V="0.12.1" # ! DON'T FORGET TO CHANGE VERSION BEFORE RUNNING !!!! run git tag -d "$V" in case accidentally ran
 T=$(date "+%d %b %Y @ %I:%M %p")
 cd "$RD" || exit
 
@@ -21,6 +21,7 @@ move get-open-wins.sh to linux-debian-lxde repo;
 move kb-tile-cur-wrkspc.sh to linux-debian-lxde repo;
 delete get-open-wins.sh;
 delete kb-tile-cur-wrkspc.sh;
+add kill-until-die.sh;
 
 [working on]
 

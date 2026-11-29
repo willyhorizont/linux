@@ -1,3 +1,32 @@
+[Last updated: 29 Nov 2026 @ 08:08 PM][version: 0.12.1]
+[new]
+add append-log-msg.sh;
+update file-manager.csv, add gnome-terminal;
+move get-open-wins.sh to linux-debian-lxde repo;
+move kb-tile-cur-wrkspc.sh to linux-debian-lxde repo;
+delete get-open-wins.sh;
+delete kb-tile-cur-wrkspc.sh;
+add kill-until-die.sh;
+
+[working on]
+
+[TODO #1]
+create rofi tile-cur-win.sh;
+create rofi Windows Notification Area or System Tray / Mac Menu Bar Extras or Status Menus / Linux Status Notifier Area or System Tray;
+
+[TODO #2]
+add rofi grid for Windows Start Menu / Mac Launchpad;
+try skippy-xd for Windows Task View / Mac Mission Control;
+dvd screensaver;
+try panel with signal support, IPC?;
+
+[TODO #3]
+check *openbox*.sh, remove openbox part if not related;
+rename script to job*, kb*, indic*, to match indic*, tui*;
+remove separate config and move it to the code instead;
+cleanup dev/*
+cleanup *i3*
+
 [Last updated: 29 Nov 2026 @ 01:13 PM][version: 0.12.0]
 [new]
 add append-log-msg.sh;
