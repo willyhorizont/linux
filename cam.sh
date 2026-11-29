@@ -1,7 +1,7 @@
 #!/bin/bash
 
 if ! command -v inotifywait >/dev/null 2>&1; then
-    notify-send "cam.sh" "Error: missing dependencies 'inotify-tools'..."
+    notify-send "[cam.sh] Error: missing dependencies [inotify-tools]"
     exit 1
 fi
 

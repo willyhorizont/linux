@@ -97,7 +97,7 @@ SHW_WIN=${FLAG_WIN:-${CFG_WIN:-$DFLT_SHW_WIN}}
 IDLE_TM_MS=$((IDLE_TM_SEC * 1000))
 
 if ! command -v xprintidle >/dev/null 2>&1 || ! command -v wmctrl >/dev/null 2>&1 || ! command -v xdotool >/dev/null 2>&1; then
-    echo "Error: missing dependencies 'xprintidle wmctrl xdotool'..."
+    "$HOME/willyhorizont.github.io/linux/append-log-msg.sh" "[dmn-screensavr.sh] Error: missing dependencies [xprintidle wmctrl xdotool]"
     exit 1
 fi
 
