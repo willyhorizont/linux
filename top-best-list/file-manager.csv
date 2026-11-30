@@ -1,9 +1,9 @@
-Name                          | Languages                           | Debian Apt Install| Launch       | Rank By Me| Cons                                      | Pros                                      | 
-Thunar (XFCE)                 | [C, GTK 3, Exo] (Core)              | thunar            | thunar       |          1|                                           | extreme lightweight, remember pref per dir| 
-Caja (MATE)                   | [C, GTK 3] (Core)                   | caja              | caja         |          2|                                           | extreme lightweight, remember pref per dir| 
-pcmanfm (LXDE)                | [C, GTK 3, LibFM] (Core)            | pcmanfm           | pcmanfm      |          3| not remember pref per dir                 | extreme lightweight                       | 
-doublecmd-gtk                 | [Object Pascal, LCL / GTK 2] (Core) | doublecmd-gtk     | doublecmd-gtk|          4| unfamiliar workflow for Windows / Mac user| extreme lightweight, remember pref per dir| 
-Nemo (Cinnamon)               | [C, GTK 3, XApp] (Core)             | nemo              | nemo         |           | DE dependencies                           | remember pref per dir                     | 
-Nautilus / GNOME Files (GNOME)| [C, GTK 4 / Libadwaita] (Core)      | nautilus          | nautilus     |           | DE dependencies                           | remember pref per dir                     | 
-Dolphin (KDE)                 | [C++, Qt 6, KDE Frameworks 6] (Core)| dolphin           | dolphin      |           | DE dependencies, Qt                       | remember pref per dir                     | 
-Konqueror (KDE)               | [C++, Qt 6, KDE Frameworks 6] (Core)| konqueror         | konqueror    |           | DE dependencies, Qt                       | remember pref per dir via .directory      | 
+Name                          | Languages                           | Debian Apt Install| Launch       | Rank By Me| Pros                                      | Cons                                      | 
+Thunar (XFCE)                 | [C, GTK 3, Exo] (Core)              | thunar            | thunar       |          1| extreme lightweight, remember pref per dir|                                           | 
+Caja (MATE)                   | [C, GTK 3] (Core)                   | caja              | caja         |          2| extreme lightweight, remember pref per dir|                                           | 
+pcmanfm (LXDE)                | [C, GTK 3, LibFM] (Core)            | pcmanfm           | pcmanfm      |          3| extreme lightweight                       | not remember pref per dir                 | 
+doublecmd-gtk                 | [Object Pascal, LCL / GTK 2] (Core) | doublecmd-gtk     | doublecmd-gtk|          4| extreme lightweight, remember pref per dir| unfamiliar workflow for Windows / Mac user| 
+Nemo (Cinnamon)               | [C, GTK 3, XApp] (Core)             | nemo              | nemo         |           | remember pref per dir                     | DE dependencies                           | 
+Nautilus / GNOME Files (GNOME)| [C, GTK 4 / Libadwaita] (Core)      | nautilus          | nautilus     |           | remember pref per dir                     | DE dependencies                           | 
+Dolphin (KDE)                 | [C++, Qt 6, KDE Frameworks 6] (Core)| dolphin           | dolphin      |           | remember pref per dir                     | DE dependencies, Qt                       | 
+Konqueror (KDE)               | [C++, Qt 6, KDE Frameworks 6] (Core)| konqueror         | konqueror    |           | remember pref per dir via .directory      | DE dependencies, Qt                       | 

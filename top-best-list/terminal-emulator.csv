@@ -1,19 +1,19 @@
-Name          | Languages                               | Debian Apt Install| Launch        | Rank By Me| Cons                                          | Pros                                   | 
-xfce4-terminal| [C, GTK 3, VTE] (Core)                  | xfce4-terminal    | xfce4-terminal|          1|                                               | extreme lightweight, built-in zoom good| 
-gnome-terminal| [C, GTK 3, VTE] (Core)                  | gnome-terminal    | gnome-terminal|          2|                                               | extreme lightweight, built-in zoom good| 
-tilix         | [D, GTK 3, VTE] (Core)                  | tilix             | tilix         |          3|                                               | extreme lightweight, built-in zoom good| 
-tilda         | [C, GTK 3, VTE] (Core)                  | tilda             | tilda         |          4|                                               | extreme lightweight, built-in zoom good| 
-alacritty     | [Rust, OpenGL] (Core)                   | alacritty         | alacritty     |          5| GPU-driven (requires OpenGL)                  | fast, built-in zoom good               | 
-kitty         | [C, Python, OpenGL] (Core)              | kitty             | kitty         |          6| GPU-driven (requires OpenGL), Python          | fast, built-in zoom good               | 
-zutty         | [C++, OpenGL ES, Xlib] (Core)           | zutty             | zutty         |          7| GPU-driven (requires OpenGL ES)               | fast, built-in zoom good               | 
-sakura        | [C, GTK 3, VTE] (Core)                  | sakura            | sakura        |          8| built-in zoom not good                        | lightweight                            | 
-mate-terminal | [C, GTK 3, VTE] (Core)                  | mate-terminal     | mate-terminal |          9| built-in zoom not good                        | lightweight                            | 
-lxterminal    | [C, GTK 3, VTE] (Core)                  | lxterminal        | lxterminal    |         10| built-in zoom not good                        | lightweight                            | 
-xterm         | [C, Xlib, Xt] (Core)                    | xterm             | xterm         |         11| no built-in zoom                              | lightweight, must have on most         | 
-urxvt         | [C++, Xlib] (Core), Perl                | rxvt-unicode      | urxvt         |         12| no built-in zoom                              | extreme lightweight, must have on most | 
-termit        | [C, GTK 3, VTE] (Core), Lua             | termit            | termit        |         13| no built-in zoom                              | lightweight                            | 
-guake         | [Python, GTK 3, VTE] (Core)             | guake             | guake         |         14| Python                                        | built-in zoom good                     | 
-st            | [C, Xlib, Xft] (Core)                   | stterm            | st            |         15| no built-in scroll, built-in zoom not good    | extreme lightweight                    | 
-wezterm       | [Rust, OpenGL / WebGPU] (Core), Lua     | N/A               | wezterm       |         16| GPU-driven (requires OpenGL), .deb            | fast, built-in zoom good               | 
-ghostty       | [Zig, GTK 4 / Libadwaita, OpenGL] (Core)| N/A               | ghostty       |         17| GPU-driven (requires OpenGL), .deb            | fast, built-in zoom good               | 
-terminator    | [Python, GTK 3, VTE] (Core)             | terminator        | terminator    |         18| Python, built-in zoom not good                |                                        | 
+Name             | Languages                               | Debian Apt Install| Launch        | Rank By Me| Pros                                   | Cons                                      | 
+Xfce Terminal    | [C, GTK 3, VTE] (Core)                  | xfce4-terminal    | xfce4-terminal|          1| extreme lightweight, built-in zoom good|                                           | 
+GNOME Terminal   | [C, GTK 3, VTE] (Core)                  | gnome-terminal    | gnome-terminal|          2| extreme lightweight, built-in zoom good|                                           | 
+tilix            | [D, GTK 3, VTE] (Core)                  | tilix             | tilix         |          3| extreme lightweight, built-in zoom good|                                           | 
+alacritty        | [Rust, OpenGL] (Core)                   | alacritty         | alacritty     |          4| fast, built-in zoom good               | GPU-driven (requires OpenGL)              | 
+kitty            | [C, Python, OpenGL] (Core)              | kitty             | kitty         |          5| fast, built-in zoom good               | GPU-driven (requires OpenGL), Python      | 
+tilda            | [C, GTK 3, VTE] (Core)                  | tilda             | tilda         |          6| extreme lightweight, built-in zoom good|                                           | 
+zutty            | [C++, OpenGL ES, Xlib] (Core)           | zutty             | zutty         |          7| fast, built-in zoom good               | GPU-driven (requires OpenGL ES)           | 
+sakura           | [C, GTK 3, VTE] (Core)                  | sakura            | sakura        |          8| lightweight                            | built-in zoom not good                    | 
+MATE Terminal    | [C, GTK 3, VTE] (Core)                  | mate-terminal     | mate-terminal |          9| lightweight                            | built-in zoom not good                    | 
+lxterminal (LXDE)| [C, GTK 3, VTE] (Core)                  | lxterminal        | lxterminal    |         10| lightweight                            | built-in zoom not good                    | 
+xterm            | [C, Xlib, Xt] (Core)                    | xterm             | xterm         |         11| lightweight, must have on most         | no built-in zoom                          | 
+urxvt            | [C++, Xlib] (Core), Perl                | rxvt-unicode      | urxvt         |         12| extreme lightweight, must have on most | no built-in zoom                          | 
+termit           | [C, GTK 3, VTE] (Core), Lua             | termit            | termit        |         13| lightweight                            | no built-in zoom                          | 
+guake            | [Python, GTK 3, VTE] (Core)             | guake             | guake         |         14| built-in zoom good                     | Python                                    | 
+st               | [C, Xlib, Xft] (Core)                   | stterm            | st            |         15| extreme lightweight                    | no built-in scroll, built-in zoom not good| 
+wezterm          | [Rust, OpenGL / WebGPU] (Core), Lua     | N/A               | wezterm       |         16| fast, built-in zoom good               | GPU-driven (requires OpenGL), .deb        | 
+ghostty          | [Zig, GTK 4 / Libadwaita, OpenGL] (Core)| N/A               | ghostty       |         17| fast, built-in zoom good               | GPU-driven (requires OpenGL), .deb        | 
+terminator       | [Python, GTK 3, VTE] (Core)             | terminator        | terminator    |         18|                                        | Python, built-in zoom not good            | 

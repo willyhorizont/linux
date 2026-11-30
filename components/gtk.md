@@ -11,15 +11,17 @@
 * jgmenu
 * xfce4-panel + xfce4-whiskermenu-plugin
 
+## launcher
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/launcher.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/launcher.csv)
+
 ## terminal
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv)
 
 ## file manager
-* pcmanfm
-* thunar
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv)
 
 ## text editor
-* mousepad
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv)
 
 ## video player
 * mpv

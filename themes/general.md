@@ -13,6 +13,5 @@ sudo apt install -y --no-install-recommends \
     breeze-icon-theme \
     adwaita-icon-theme \
     papirus-icon-theme \
-    numix-icon-theme-circle \
     ""
 ```
