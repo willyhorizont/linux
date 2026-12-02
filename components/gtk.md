@@ -12,7 +12,7 @@
 * xfce4-panel + xfce4-whiskermenu-plugin
 
 ## launcher
-check [https://github.com/willyhorizont/linux/blob/main/top-best-list/launcher.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/launcher.csv)
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/app-launcher.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/app-launcher.csv)
 
 ## terminal
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv)

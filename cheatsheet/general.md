@@ -115,3 +115,44 @@ i3-msg "[id=$WID] kill"
 xdotool windowkill "$WID"
 xkill -id "$WID"
 ```
+
+## Restart Display Manager
+```sudo systemctl restart lightdm```
+
+## Adjust Default Terminal
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv)
+```sh
+sudo update-alternatives --set x-terminal-emulator /usr/bin/xfce4-terminal.wrapper
+sudo update-alternatives --config x-terminal-emulator
+```
+
+## Adjust Default File Manager
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv)
+```sh
+xdg-mime default thunar.desktop inode/directory
+```
+
+## Adjust Default Text Editor
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv)
+```sh
+xdg-mime default pluma.desktop text/plain
+sudo update-alternatives --config editor
+```
+
+## Adjust Default Web Browser
+check [https://github.com/willyhorizont/linux/blob/main/top-best-list/web-browser.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/web-browser.csv)
+```sh
+xdg-settings set default-web-browser firefox-esr.desktop
+sudo update-alternatives --config x-www-browser
+sudo update-alternatives --config gnome-www-browser
+```
+
+## Adjust Cursor Theme
+```sh
+sudo update-alternatives --config x-cursor-theme
+```
+
+## List All Non American English Input
+```sh
+dpkg -l | grep -i -E "mozc|scim|fcitx"
+```

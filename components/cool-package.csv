@@ -31,6 +31,7 @@ https://github.com/xxxserxxx/gotop                                              
 nmon                                                                                             ; task-manager, system-resource-monitor
 glances                                                                                          ; task-manager, system-resource-monitor; python
 gtop                                                                                             ; task-manager, system-resource-monitor; javascript
+xcur2png                                                                                         ; image-editor                         ; 
 https://github.com/dylanaraps/pure-bash-bible                                                    ; utils
 https://github.com/dylanaraps/pure-sh-bible                                                      ; utils
 https://github.com/agarrharr/awesome-cli-apps                                                    ; more

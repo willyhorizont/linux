@@ -1,3 +1,34 @@
+[Last updated: 02 Dec 2026 @ 06:19 PM][version: 0.13.3]
+[new]
+update top-best-list terminal-emulator.csv;
+update top-best-list file-manager.csv;
+update top-best-list text-editor.csv;
+update top-best-list app-launcher.csv;
+update top-best-list panel-bar.csv;
+update top-best-list web-browser.csv;
+update post-install general.md;
+update post-install debian-apt.md;
+update components general.md;
+
+[working on]
+
+[TODO #1]
+create rofi tile-cur-win.sh;
+create rofi Windows Notification Area or System Tray / Mac Menu Bar Extras or Status Menus / Linux Status Notifier Area or System Tray;
+
+[TODO #2]
+add rofi grid for Windows Start Menu / Mac Launchpad;
+try skippy-xd for Windows Task View / Mac Mission Control;
+dvd screensaver;
+try panel with signal support, IPC?;
+
+[TODO #3]
+check *openbox*.sh, remove openbox part if not related;
+rename script to job*, kb*, indic*, to match indic*, tui*;
+remove separate config and move it to the code instead;
+cleanup dev/*
+cleanup *i3*
+
 [Last updated: 01 Dec 2026 @ 01:52 AM][version: 0.13.0]
 [new]
 update top-best-list file-manager.csv;
