@@ -83,10 +83,16 @@ pstree -ap >> "$HOME/Codes/linux-debian-lxde/dev/cmd-out-$(date +%Y-%m-%d-%H%M%S
 procs --only pid,name,command >> "$HOME/Codes/linux-debian-lxde/dev/cmd-out-$(date +%Y-%m-%d-%H%M%S-%3N).txt"
 ```
 
-### List all service
+### List all units
 ```sh
-systemctl list-units --state=running > "$HOME/Codes/linux-debian-lxde/service.txt"
-systemctl list-units --state=running --user > "$HOME/Codes/linux-debian-lxde/service-user.txt"
+systemctl list-units --state=running,listening > "$HOME/Codes/linux-debian-lxde/units.txt"
+systemctl list-units --state=running,listening --user > "$HOME/Codes/linux-debian-lxde/units-user.txt"
+```
+
+### List all unit-files
+```sh
+systemctl list-unit-files --state=enabled,disabled,masked > "$HOME/Codes/linux-debian-lxde/unit-files.txt"
+systemctl list-unit-files --user --state=enabled,disabled,masked > "$HOME/Codes/linux-debian-lxde/unit-files-user.txt"
 ```
 
 ### List all package
