@@ -134,20 +134,45 @@ xkill -id "$WID"
 ## Adjust Default Terminal
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv)
 ```sh
-sudo update-alternatives --set x-terminal-emulator /usr/bin/xfce4-terminal.wrapper
+if command -v xfce4-terminal >/dev/null 2>&1; then
+    sudo update-alternatives --set x-terminal-emulator /usr/bin/xfce4-terminal.wrapper
+elif command -v gnome-terminal >/dev/null 2>&1; then
+    sudo update-alternatives --set x-terminal-emulator /usr/bin/gnome-terminal.wrapper
+elif command -v tilix >/dev/null 2>&1; then
+    sudo update-alternatives --set x-terminal-emulator /usr/bin/tilix.wrapper 2>/dev/null || \
+    sudo update-alternatives --set x-terminal-emulator /usr/bin/tilix
+elif command -v alacritty >/dev/null 2>&1; then
+    sudo update-alternatives --set x-terminal-emulator /usr/bin/alacritty
+elif command -v kitty >/dev/null 2>&1; then
+    sudo update-alternatives --set x-terminal-emulator /usr/bin/kitty
+fi
 sudo update-alternatives --config x-terminal-emulator
 ```
 
 ## Adjust Default File Manager
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv)
 ```sh
-xdg-mime default thunar.desktop inode/directory
+if command -v caja >/dev/null 2>&1; then
+    xdg-mime default caja-browser.desktop inode/directory
+elif command -v nemo >/dev/null 2>&1; then
+    xdg-mime default nemo.desktop inode/directory
+elif command -v thunar >/dev/null 2>&1; then
+    xdg-mime default thunar.desktop inode/directory
+elif command -v nautilus >/dev/null 2>&1; then
+    xdg-mime default org.gnome.Nautilus.desktop inode/directory
+fi
 ```
 
 ## Adjust Default Text Editor
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv)
 ```sh
-xdg-mime default pluma.desktop text/plain
+if command -v pluma >/dev/null 2>&1; then
+    xdg-mime default pluma.desktop text/plain
+elif command -v gedit >/dev/null 2>&1; then
+    xdg-mime default org.gnome.gedit.desktop text/plain
+elif command -v geany >/dev/null 2>&1; then
+    xdg-mime default geany.desktop text/plain
+fi
 sudo update-alternatives --config editor
 ```
 
