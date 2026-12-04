@@ -29,7 +29,7 @@ Windows = $control ➡️ $super ➡️ $meta
 Mac     = $control ➡️ $meta  ➡️ $super
 ```
 
-## open Windows File Explorer / Mac Finder / Linux Thunar or PCManFM
+## open Windows File Explorer / Mac Finder
 ```
 # Linux
 $super+e
@@ -38,7 +38,7 @@ $super+e
 # Mac
 ```
 
-## open Windows Start Menu / Mac Launchpad / Linux xfce4-popup-whiskermenu or jgmenu or dmenu or rofi
+## open Windows Start Menu / Mac Launchpad
 ```
 # Linux
 $super
@@ -51,7 +51,7 @@ $super
 F4
 ```
 
-## open Windows Run or PowerToys Run / Mac Spotlight or Alfred / Linux dmenu or rofi
+## open Mac Spotlight
 ```
 # Linux
 $super+d
@@ -71,7 +71,7 @@ $control+$meta+t
 # Mac
 ```
 
-## open Windows Task Manager / Mac Activity Monitor / Linux btop
+## open Windows Task Manager / Mac Activity Monitor
 ```
 # Linux
 # Windows
@@ -119,7 +119,7 @@ $control+$right
 $control+$left
 ```
 
-## open Windows Task View / Mac Mission Control / Linux rofi
+## open Windows Task View / Mac Mission Control
 ```
 # Linux
 # Windows
