@@ -215,8 +215,6 @@ elif command -v alacritty >/dev/null 2>&1; then
     sudo update-alternatives --set x-terminal-emulator /usr/bin/alacritty
 elif command -v kitty >/dev/null 2>&1; then
     sudo update-alternatives --set x-terminal-emulator /usr/bin/kitty
-elif command -v terminator >/dev/null 2>&1; then
-    sudo update-alternatives --set x-terminal-emulator /usr/bin/terminator
 fi
 sudo update-alternatives --config x-terminal-emulator
 ```
