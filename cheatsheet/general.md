@@ -28,9 +28,20 @@ cur_actv_win_id_dec=$(xdotool getactivewindow 2>/dev/null)
 cur_actv_win_id_hex=$(printf "0x%08llx" "$cur_actv_win_id_dec" 2>/dev/null || printf "0x%08x" "$cur_actv_win_id_dec" 2>/dev/null)
 ```
 
-### Check is installed
+### Check is X installed
 ```sh
-dpkg -l diodon copyq parcellite rofi-greenclip clipster xclip xsel 2>/dev/null
+X="jq"
+if true \
+&& [[ $(dpkg-query -W -f='${Status}' "$X" 2>/dev/null) == "install ok installed" ]] \
+&& [[ $(dpkg -l "$X" 2>/dev/null | awk '/^ii/ {print $1}') == "ii" ]] \
+&& [[ $(dpkg -s "$X" 2>/dev/null | awk -F': ' '/^Status:/ {print $2}') == "install ok installed" ]] \
+&& [[ -n $(apt list --installed "$X" 2>/dev/null) ]] \
+&& true; then
+    X_IS_INSTALLED=true
+else
+    X_IS_INSTALLED=false
+fi
+echo "$X_IS_INSTALLED"
 ```
 
 ### Detect key symbol
@@ -98,6 +109,65 @@ systemctl list-unit-files --user --state=enabled,disabled,masked > "$HOME/Codes/
 ### List all package
 ```sh
 dpkg -l > "$HOME/Codes/linux-debian-lxde/dpkg-l.txt"
+```
+
+### List all x-terminal-emulator provider terminal emulator in debian apt install
+```bash
+apt-cache showpkg x-terminal-emulator
+apt-cache showpkg x-terminal-emulator | awk '/Reverse Provides:/,0' | tail -n +2 | awk '{print $1}' | sort -u
+apt-cache search --names-only '^x-terminal-emulator$'
+command -v aptitude >/dev/null 2>&1 && aptitude search '?provides(x-terminal-emulator)'
+X="dctrl-tools"
+if true \
+&& [[ $(dpkg-query -W -f='${Status}' "$X" 2>/dev/null) == "install ok installed" ]] \
+&& [[ $(dpkg -l "$X" 2>/dev/null | awk '/^ii/ {print $1}') == "ii" ]] \
+&& [[ $(dpkg -s "$X" 2>/dev/null | awk -F': ' '/^Status:/ {print $2}') == "install ok installed" ]] \
+&& [[ -n $(apt list --installed "$X" 2>/dev/null) ]] \
+&& true; then
+    X_IS_INSTALLED=true
+else
+    X_IS_INSTALLED=false
+fi
+[[ $X_IS_INSTALLED == true ]] && command -v grep-aptavail >/dev/null 2>&1 && grep-aptavail -F Provides -s Package x-terminal-emulator
+xdg-open https://packages.debian.org/trixie/x-terminal-emulator
+```
+
+### List all inode/directory provider file manager in debian apt install
+```bash
+# zgrep -B 15 "inode/directory" /var/lib/apt/lists/*dep11*Components*.yml.gz 2>/dev/null | awk '/Package:/ {print $2}' | sort -u
+# X="appstream"
+# if true \
+# && [[ $(dpkg-query -W -f='${Status}' "$X" 2>/dev/null) == "install ok installed" ]] \
+# && [[ $(dpkg -l "$X" 2>/dev/null | awk '/^ii/ {print $1}') == "ii" ]] \
+# && [[ $(dpkg -s "$X" 2>/dev/null | awk -F': ' '/^Status:/ {print $2}') == "install ok installed" ]] \
+# && [[ -n $(apt list --installed "$X" 2>/dev/null) ]] \
+# && true; then
+#     X_IS_INSTALLED=true
+# else
+#     X_IS_INSTALLED=false
+# fi
+# [[ $X_IS_INSTALLED == true ]] && appstreamcli search "inode/directory"
+xdg-open https://wiki.debian.org/MimeTypesSupport/PackageList
+xdg-open https://wiki.debian.org/FileManager
+```
+
+### List all text/plain provider text editor in debian apt install
+```bash
+# zgrep -B 15 "text/plain" /var/lib/apt/lists/*dep11*Components*.yml.gz 2>/dev/null | awk '/Package:/ {print $2}' | sort -u
+# X="appstream"
+# if true \
+# && [[ $(dpkg-query -W -f='${Status}' "$X" 2>/dev/null) == "install ok installed" ]] \
+# && [[ $(dpkg -l "$X" 2>/dev/null | awk '/^ii/ {print $1}') == "ii" ]] \
+# && [[ $(dpkg -s "$X" 2>/dev/null | awk -F': ' '/^Status:/ {print $2}') == "install ok installed" ]] \
+# && [[ -n $(apt list --installed "$X" 2>/dev/null) ]] \
+# && true; then
+#     X_IS_INSTALLED=true
+# else
+#     X_IS_INSTALLED=false
+# fi
+# [[ $X_IS_INSTALLED == true ]] && appstreamcli search "text/plain"
+xdg-open https://wiki.debian.org/MimeTypesSupport/PackageList
+xdg-open https://wiki.debian.org/TextEditor
 ```
 
 ### Get pid from window id (_NET_WM_PID)
