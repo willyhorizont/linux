@@ -239,14 +239,14 @@ check [https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manag
 ```sh
 if false; then
     true
-elif command -v caja >/dev/null 2>&1; then
-    xdg-mime default caja-browser.desktop inode/directory
 elif command -v nemo >/dev/null 2>&1; then
     xdg-mime default nemo.desktop inode/directory
-elif command -v pcmanfm >/dev/null 2>&1; then
-    xdg-mime default pcmanfm.desktop inode/directory
 elif command -v thunar >/dev/null 2>&1; then
     xdg-mime default thunar.desktop inode/directory
+elif command -v pcmanfm >/dev/null 2>&1; then
+    xdg-mime default pcmanfm.desktop inode/directory
+elif command -v caja >/dev/null 2>&1; then
+    xdg-mime default caja-browser.desktop inode/directory
 fi
 # No sudo update-alternatives --config X version available
 ```
