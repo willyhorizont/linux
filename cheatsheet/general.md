@@ -270,6 +270,10 @@ elif command -v vivaldi >/dev/null 2>&1 || command -v vivaldi-stable >/dev/null 
     sudo update-alternatives --set x-www-browser /usr/bin/vivaldi 2>/dev/null
     sudo update-alternatives --set gnome-www-browser /usr/bin/vivaldi-stable 2>/dev/null || \
     sudo update-alternatives --set gnome-www-browser /usr/bin/vivaldi 2>/dev/null
+elif command -v firefox >/dev/null 2>&1; then
+    xdg-settings set default-web-browser firefox.desktop
+    sudo update-alternatives --set x-www-browser /usr/bin/firefox
+    sudo update-alternatives --set gnome-www-browser /usr/bin/firefox
 elif command -v firefox-esr >/dev/null 2>&1; then
     xdg-settings set default-web-browser firefox-esr.desktop
     sudo update-alternatives --set x-www-browser /usr/bin/firefox-esr
