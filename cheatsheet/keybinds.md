@@ -29,7 +29,7 @@ Windows = $control ➡️ $super ➡️ $meta
 Mac     = $control ➡️ $meta  ➡️ $super
 ```
 
-## open Windows File Explorer / Mac Finder
+## open Windows File Explorer / Mac Finder / Linux File Manager
 ```
 # Linux
 $super+e

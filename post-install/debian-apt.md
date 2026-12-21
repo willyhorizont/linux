@@ -24,6 +24,8 @@ flatpak install flathub com.obsproject.Studio
 flatpak install flathub org.inkscape.Inkscape
 # Install GIMP
 flatpak install flathub org.gimp.GIMP
+# Install Screenshot Tool
+flatpak install flathub org.flameshot.Flameshot
 # Install Epiphany (GNOME Web)
 flatpak install flathub org.gnome.Epiphany
 ```
