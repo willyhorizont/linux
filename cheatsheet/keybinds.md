@@ -91,7 +91,7 @@ $super+d
 $super+F3
 ```
 
-## cycle through Windows Tasks / Mac applications / Linux windows
+## cycle between Windows Tasks / Mac applications / Linux windows
 ```
 # Linux
 $meta+$tab
@@ -149,4 +149,15 @@ $control+$super+$delete
 $control+$meta+$delete
 $control+$super+$delete
 $super+$shift+e
+```
+
+## tty
+```
+$control+$meta+"F1"
+$control+$meta+"F2"
+$control+$meta+"F3"
+$control+$meta+"F4"
+$control+$meta+"F5"
+$control+$meta+"F6"
+$control+$meta+"F7"
 ```
