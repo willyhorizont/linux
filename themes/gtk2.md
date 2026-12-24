@@ -12,6 +12,8 @@ https://www.gnome-look.org/p/1013967 # WinAte
 https://www.opendesktop.org/s/window-managers/browse/
 https://www.gnome-look.org/browse?cat=140&page=1&ord=rating
 https://www.opendesktop.org/browse?cat=140&page=1&ord=rating
+breeze-gtk-theme
+gnome-themes-extra
 ```
 
 ## Window Border theme

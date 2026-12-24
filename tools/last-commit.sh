@@ -1,13 +1,23 @@
 #!/bin/bash
 
-$HOME/willyhorizont.github.io/linux-debian-lxde/confirm-cmd.sh --msg "Confirm Commit" || exit 1
-
 SD=$(dirname "$(realpath "$0")")
 RD=$(realpath "$SD/..")
-V="0.14.24" # ! DON'T FORGET TO CHANGE VERSION BEFORE RUNNING !!!! run git tag -d "$V" in case accidentally ran
+V="0.14.25" # ! DON'T FORGET TO CHANGE VERSION BEFORE RUNNING !!!! run git tag -d "$V" in case accidentally ran
 T=$(date "+%d %b %Y @ %I:%M %p")
 cd "$RD" || exit
-
+esc_v() {
+    [[ "$1" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || return 1
+    printf '%s' "${1//./\\.}"
+}
+if ! v_esc=$(esc_v "$V"); then
+    echo "[Error] Invalid version format [$V]!" >&2
+    exit 1
+fi
+if [ -f "$RD/changelog.txt" ] && grep -q "version: ${v_esc}" "$RD/changelog.txt"; then
+    echo "[Error] Version [$V] already used!" >&2
+    exit 1
+fi
+$HOME/willyhorizont.github.io/linux-debian-lxde/confirm-cmd.sh --msg "Confirm Commit" || exit 1
 H="
 [Last updated: $T][version: $V]
 "
@@ -15,7 +25,7 @@ H=$(sed -e '/./,$!d' <<< "$H")
 # ! DON'T FORGET TO CHANGE COMMIT MESSAGE BEFORE RUNNING !!!!
 M="
 [new]
-upate keybinds.md;
+upate bar.csv, update awesome wibar;
 
 [working on]
 

@@ -1,0 +1,5 @@
+breeze-gtk-theme
+arc-theme
+numix-gtk-theme
+greybird-gtk-theme
+orchis-gtk-theme

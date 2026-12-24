@@ -83,4 +83,5 @@ history | grep "apt install"
 apt-cache rdepends --installed libunicode-linebreak-perl
 apt purge --simulate libunicode-linebreak-perl && apt autoremove --purge --simulate
 apt remove libunicode-linebreak-perl --simulate
+dpkg-query -W -f='${Package}: ${Depends}\n' | grep 'libgtk2.0-0' | cut -d ':' -f 1
 ```
