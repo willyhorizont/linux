@@ -26,6 +26,10 @@ flatpak install flathub org.inkscape.Inkscape
 flatpak install flathub org.gimp.GIMP
 # Install Screenshot Tool
 flatpak install flathub org.flameshot.Flameshot
-# Install Epiphany (GNOME Web)
+# Install Epiphany GNOME Web Browser
 flatpak install flathub org.gnome.Epiphany
+# Install CudaText Text Editor
+io.github.cudatext.CudaText-Qt
+# Install NotepadNext Text Editor
+com.github.dail8859.NotepadNext
 ```

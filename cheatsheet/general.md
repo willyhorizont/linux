@@ -204,91 +204,24 @@ xkill -id "$WID"
 ## Adjust Default Terminal
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/terminal-emulator.csv)
 ```sh
-if false; then
-    true
-elif command -v xfce4-terminal >/dev/null 2>&1; then
-    sudo update-alternatives --set x-terminal-emulator /usr/bin/xfce4-terminal.wrapper
-elif command -v tilix >/dev/null 2>&1; then
-    sudo update-alternatives --set x-terminal-emulator /usr/bin/tilix.wrapper 2>/dev/null || \
-    sudo update-alternatives --set x-terminal-emulator /usr/bin/tilix
-elif command -v alacritty >/dev/null 2>&1; then
-    sudo update-alternatives --set x-terminal-emulator /usr/bin/alacritty
-elif command -v kitty >/dev/null 2>&1; then
-    sudo update-alternatives --set x-terminal-emulator /usr/bin/kitty
-fi
 sudo update-alternatives --config x-terminal-emulator
 ```
 
 ## Adjust Default Text Editor
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/text-editor.csv)
 ```sh
-if false; then
-    true
-elif command -v pluma >/dev/null 2>&1; then
-    xdg-mime default pluma.desktop text/plain
-elif command -v geany >/dev/null 2>&1; then
-    xdg-mime default geany.desktop text/plain
-elif command -v gedit >/dev/null 2>&1; then
-    xdg-mime default org.gnome.gedit.desktop text/plain
-fi
 sudo update-alternatives --config editor
 ```
 
 ## Adjust Default File Manager
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/file-manager.csv)
 ```sh
-if false; then
-    true
-elif command -v thunar >/dev/null 2>&1; then
-    xdg-mime default thunar.desktop inode/directory
-elif command -v nemo >/dev/null 2>&1; then
-    xdg-mime default nemo.desktop inode/directory
-elif command -v pcmanfm >/dev/null 2>&1; then
-    xdg-mime default pcmanfm.desktop inode/directory
-elif command -v caja >/dev/null 2>&1; then
-    xdg-mime default caja-browser.desktop inode/directory
-fi
 # No sudo update-alternatives --config X version available
 ```
 
 ## Adjust Default Web Browser
 check [https://github.com/willyhorizont/linux/blob/main/top-best-list/web-browser.csv](https://github.com/willyhorizont/linux/blob/main/top-best-list/web-browser.csv)
 ```sh
-if false; then
-    true
-elif command -v brave >/dev/null 2>&1 || command -v brave-browser >/dev/null 2>&1 || command -v brave-browser-stable >/dev/null 2>&1; then
-    xdg-settings set default-web-browser brave-browser.desktop
-    sudo update-alternatives --set x-www-browser /usr/bin/brave-browser-stable 2>/dev/null || \
-    sudo update-alternatives --set x-www-browser /usr/bin/brave-browser 2>/dev/null || \
-    sudo update-alternatives --set x-www-browser /usr/bin/brave 2>/dev/null
-    sudo update-alternatives --set gnome-www-browser /usr/bin/brave-browser-stable 2>/dev/null || \
-    sudo update-alternatives --set gnome-www-browser /usr/bin/brave-browser 2>/dev/null || \
-    sudo update-alternatives --set gnome-www-browser /usr/bin/brave 2>/dev/null
-elif command -v vivaldi >/dev/null 2>&1 || command -v vivaldi-stable >/dev/null 2>&1; then
-    xdg-settings set default-web-browser vivaldi-stable.desktop
-    sudo update-alternatives --set x-www-browser /usr/bin/vivaldi-stable 2>/dev/null || \
-    sudo update-alternatives --set x-www-browser /usr/bin/vivaldi 2>/dev/null
-    sudo update-alternatives --set gnome-www-browser /usr/bin/vivaldi-stable 2>/dev/null || \
-    sudo update-alternatives --set gnome-www-browser /usr/bin/vivaldi 2>/dev/null
-elif command -v firefox >/dev/null 2>&1; then
-    xdg-settings set default-web-browser firefox.desktop
-    sudo update-alternatives --set x-www-browser /usr/bin/firefox
-    sudo update-alternatives --set gnome-www-browser /usr/bin/firefox
-elif command -v firefox-esr >/dev/null 2>&1; then
-    xdg-settings set default-web-browser firefox-esr.desktop
-    sudo update-alternatives --set x-www-browser /usr/bin/firefox-esr
-    sudo update-alternatives --set gnome-www-browser /usr/bin/firefox-esr
-elif command -v epiphany >/dev/null 2>&1 || command -v epiphany-browser >/dev/null 2>&1; then
-    xdg-settings set default-web-browser org.gnome.Epiphany.desktop
-    sudo update-alternatives --set x-www-browser /usr/bin/epiphany-browser 2>/dev/null || \
-    sudo update-alternatives --set x-www-browser /usr/bin/epiphany 2>/dev/null
-    sudo update-alternatives --set gnome-www-browser /usr/bin/epiphany-browser 2>/dev/null || \
-    sudo update-alternatives --set gnome-www-browser /usr/bin/epiphany 2>/dev/null
-elif command -v chromium >/dev/null 2>&1; then
-    xdg-settings set default-web-browser chromium.desktop
-    sudo update-alternatives --set x-www-browser /usr/bin/chromium
-    sudo update-alternatives --set gnome-www-browser /usr/bin/chromium
-fi
 sudo update-alternatives --config x-www-browser
 sudo update-alternatives --config gnome-www-browser
 ```
